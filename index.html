@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gummy</title>
+
+    <!--CSS-->
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <!--BOX ICONS-->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/boxicons@latest/css/boxicons.min.css"
+    />
+    <!-- Link Swiper's CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+  </head>
+
+  <body>
+    <!--NAVBAR-->
+    <header>
+      <a href="#" class="logo">
+        <img src="icons/bx-bear.svg" alt="Gummy logo" class="logo-icon" />
+        Gummy
+      </a>
+      <div class="bx bx-menu" id="menu-icon"></div>
+      <ul class="navbar">
+        <li><a href="#home" class="home-active">Inicio</a></li>
+        <li><a href="#categories" class="categories">Categorias</a></li>
+        <li><a href="#products">Productos</a></li>
+        <li><a href="#contact">Contacto</a></li>
+      </ul>
+    </header>
+
+    <!--HOME-->
+    <section class="home swiper" id="home">
+      <div class="swiper-wrapper">
+        <!--SLIDE 1-->
+        <div class="swiper-slide container">
+          <div class="home-text">
+            <span>Sorprende con Gummy</span>
+            <h1>Regalos dulces <br />para cualquier ocasión</h1>
+            <a href="#" class="btn"
+              >Comprar<i class="bx bx-right-arrow-alt"></i
+            ></a>
+          </div>
+          <img src="icons/gummy.png" alt="" />
+        </div>
+        <!--SLIDE 2-->
+        <div class="swiper-slide container">
+          <div class="home-text">
+            <span>Sorprende con Gummy</span>
+            <h1>Regalos dulces <br />para cualquier ocasión</h1>
+            <a href="#" class="btn"
+              >Comprar<i class="bx bx-right-arrow-alt"></i
+            ></a>
+          </div>
+          <img src="icons/gummy.png" alt="" />
+        </div>
+        <!--SLIDE 3-->
+        <div class="swiper-slide container">
+          <div class="home-text">
+            <span>Sorprende con Gummy</span>
+            <h1>Regalos dulces <br />para cualquier ocasión</h1>
+            <a href="#" class="btn"
+              >Comprar <i class="bx bx-right-arrow-alt"></i
+            ></a>
+          </div>
+          <img src="icons/gummy.png" alt="" />
+        </div>
+      </div>
+
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </section>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!--Link JS-->
+    <script src="js/main.js"></script>
+  </body>
+</html>

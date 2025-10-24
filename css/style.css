@@ -1,0 +1,187 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  scroll-padding-top: 2rem;
+  scroll-behavior: smooth;
+}
+
+:root {
+  --beige: #f7e4c8;
+  --fucsia: #e51672;
+  --black-rose: #b0145a;
+  --light-rose: #ff6eb6;
+  --text-color: #333;
+}
+
+section {
+  padding: 4.5rem 0 1.5rem;
+}
+
+img {
+  width: 100%;
+}
+
+body {
+  background: var(--beige);
+  color: var(--text-color);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--black-rose);
+  column-gap: 0.5rem;
+}
+
+.logo-icon {
+  width: 1.5rem;
+  margin-right: 0.5rem; /* espacio entre icono y texto */
+  margin-left: 0.5rem; /* espacio entre icono y borde */
+  color: var(--black-rose);
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: var(--beige);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  padding: 20px 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: 0.5s;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  column-gap: 0.7rem;
+}
+
+.navbar a {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--black-rose);
+  padding: 0.5rem 1rem;
+  border-radius: 1rem;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  background: var(--fucsia);
+  color: var(--beige);
+  border-radius: 1rem;
+}
+
+#menu-icon {
+  font-size: 1.5rem;
+  color: var(--black-rose);
+  cursor: pointer;
+  z-index: 10001;
+  display: none;
+}
+
+.container {
+  position: relative;
+  width: 100%;
+  min-height: 640px;
+  display: flex;
+  align-items: center;
+  /*background: url(/icons/logo.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;*/
+}
+
+.container img {
+  width: 400px;
+  position: absolute;
+  right: 100px;
+  bottom: 110px;
+  padding: 0;
+  margin: 0;
+}
+
+.home-text {
+  padding-top: 200px;
+  padding-left: 100px;
+}
+
+.home-text span {
+  font-weight: 400;
+  text-transform: uppercase;
+  color: var(--fucsia);
+}
+
+.home-text h1 {
+  font-size: 2.4rem;
+  font-weight: 400;
+  margin-bottom: 1rem;
+  color: var(--text-color);
+}
+
+/*COMPRA AHORA*/
+.btn {
+  padding: 0.6rem 1rem;
+  background: var(--fucsia);
+  color: var(--beige);
+  font-weight: 400;
+  border-radius: 5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: 2rem;
+  max-width: 160px;
+}
+
+.btn .bx {
+  padding: 4px;
+  background: var(--beige);
+  color: var(--text-color);
+  border-radius: 1rem;
+  font-size: 20px;
+  margin: auto;
+}
+
+.btn:hover {
+  color: var(--beige);
+  box-shadow: -10px 0px 1px rgba(229, 22, 114, 0.4);
+  transition: 0.2s ease;
+}
+
+/*SWIPER*/
+.swiper-button-next {
+  background: url(/icons/arrow-right.png);
+  background-repeat: no-repeat;
+  background-size: 100% auto;
+  background-position: center;
+  margin-right: 20px;
+}
+
+.swiper-button-next::after {
+  display: none;
+}
+
+.swiper-button-prev {
+  background: url(/icons/arrow-left-stroke.png);
+  background-repeat: no-repeat;
+  background-size: 100% auto;
+  background-position: center;
+  margin-left: 20px;
+}
+
+.swiper-button-prev::after {
+  display: none;
+}
